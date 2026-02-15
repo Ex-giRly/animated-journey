@@ -1,0 +1,23 @@
+my_set = {1, 2, 3}
+print(my_set)
+
+my_set = {1.3, "hello", (1, 2, 3)}
+
+print(my_set)
+
+my_set = {1, 3, 4, 5, 2, 4, 5, 2, 4, 5, 2, 4, 2, 5}
+print(my_set)
+
+
+my_set = set([1,2,3,4,2,1,3,4])
+print(my_set, "\n")
+
+
+
+num_set = set([0, 1, 2, 3, 5, 3, 4, 2])
+
+print("original set: ")
+print(num_set)
+num_set.pop()
+print("After removing the first element from the said set")
+print(num_set,"\n")
